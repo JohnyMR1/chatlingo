@@ -3,3 +3,5 @@
 </p>
 
 ChatLingo translates Minecraft chat and Essential friend messages, right in the game.
+
+**Download on Modrinth:** https://modrinth.com/mod/chatlingo
